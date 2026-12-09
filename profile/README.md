@@ -41,7 +41,7 @@ Qui il team sviluppa gli **strumenti interni** che sostengono il metodo: dashboa
 | **Automazioni** | `GS-Bot-Discord` | Bot del team: invio del Bio Profilo e dello Starter Check e altre automazioni | 25 nov 2026 |
 |  | `BIO_Profilo` | Bio Profilo dei clienti | 25 nov 2026 |
 |  | `lovableTOhubspot` | Pubblicazione automatica delle landing Lovable su HubSpot | 25 nov 2026 |
-| **AI** | `gs-mind-memoria` | La memoria dell'assistente GS Mind | 25 nov 2026 |
+| **AI** | `gs-mind-memoria` | La memoria dell'assistente GS Mind | 9 dic 2026 |
 |  | `assistenteLOFT` | Assistente AI del team, con permessi diversi per ogni utente | 25 nov 2026 |
 | **Strumenti** | [`PortaleQuiz`](https://github.com/GS-Loft-Dev/PortaleQuiz) | Quiz a tempo e survey interne per il team | 25 nov 2026 |
 | **Dati** | `data_management_project` | Centralizzazione dei dati di HubSpot e dei database interni | 25 nov 2026 |
