@@ -45,17 +45,6 @@
       "nuovo": false
     },
     {
-      "nome": "lovableTOhubspot",
-      "gruppo": "Automazioni",
-      "testo": "Pubblicazione automatica delle landing Lovable su HubSpot",
-      "privato": true,
-      "url": null,
-      "lingua": "JavaScript",
-      "aggiornato": "2026-11-25T15:48:49Z",
-      "aggiornato_it": "25 nov 2026",
-      "nuovo": false
-    },
-    {
       "nome": "gs-mind-memoria",
       "gruppo": "AI",
       "testo": "La memoria dell'assistente GS Mind",
@@ -122,8 +111,8 @@
       "nuovo": true
     }
   ],
-  "totale": 11,
-  "privati": 7,
+  "totale": 10,
+  "privati": 6,
   "ultimo": {
     "nome": "gs-mind-memoria",
     "data": "9 dic 2026"

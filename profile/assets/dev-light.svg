@@ -7,7 +7,7 @@
 <animate attributeName="stroke" values="#D9D9D9;#0C0C0C;#D9D9D9" dur="1.2s" begin="2.6s;6.6s;10.6s" fill="remove"/></rect>
 <text x="762" y="89" font-size="15" font-weight="500" fill="#0C0C0C">Dashboard  (2)</text><text x="762" y="108" font-size="12.5" fill="#6B6B6B">Portale-Sales · dash-previntegratori</text></g><g class="out" style="--i:1"><rect x="742" y="132" width="482" height="52" rx="14" fill="#FFFFFF" stroke="#D9D9D9">
 <animate attributeName="stroke" values="#D9D9D9;#0C0C0C;#D9D9D9" dur="1.2s" begin="3.0s;7.0s;11.0s" fill="remove"/></rect>
-<text x="762" y="155" font-size="15" font-weight="500" fill="#0C0C0C">Automazioni  (3)</text><text x="762" y="174" font-size="12.5" fill="#6B6B6B">GS-Bot-Discord · BIO_Profilo · lovableTOhubspot</text></g><g class="out" style="--i:2"><rect x="742" y="198" width="482" height="52" rx="14" fill="#FFFFFF" stroke="#D9D9D9">
+<text x="762" y="155" font-size="15" font-weight="500" fill="#0C0C0C">Automazioni  (2)</text><text x="762" y="174" font-size="12.5" fill="#6B6B6B">GS-Bot-Discord · BIO_Profilo</text></g><g class="out" style="--i:2"><rect x="742" y="198" width="482" height="52" rx="14" fill="#FFFFFF" stroke="#D9D9D9">
 <animate attributeName="stroke" values="#D9D9D9;#0C0C0C;#D9D9D9" dur="1.2s" begin="3.4s;7.4s;11.4s" fill="remove"/></rect>
 <text x="762" y="221" font-size="15" font-weight="500" fill="#0C0C0C">AI  (2)</text><text x="762" y="240" font-size="12.5" fill="#6B6B6B">gs-mind-memoria · assistenteLOFT</text></g><g class="out" style="--i:3"><rect x="742" y="264" width="482" height="52" rx="14" fill="#FFFFFF" stroke="#D9D9D9">
 <animate attributeName="stroke" values="#D9D9D9;#0C0C0C;#D9D9D9" dur="1.2s" begin="3.8s;7.8s;11.8s" fill="remove"/></rect>
